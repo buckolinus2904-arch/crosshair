@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/crosshairs/:path*", "destination": "/api/crosshairs?_p=:path*" }
+  ]
+}
